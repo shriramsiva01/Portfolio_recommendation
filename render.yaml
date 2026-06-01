@@ -1,0 +1,27 @@
+# ============================================================
+# render.yaml — Render Blueprint (Infrastructure as Code)
+# ============================================================
+# Deploy to Render with one click:
+#   1. Push this file to your GitHub repo
+#   2. Go to render.com → New → Blueprint
+#   3. Connect your repo → Render auto-deploys
+# ============================================================
+
+services:
+  # --- FastAPI Backend ---
+  - type: web
+    name: portfolio-rec-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./data/portfolio_rec.db
+      - key: APP_NAME
+        value: AI Portfolio Recommendation System
+      - key: APP_VERSION
+        value: "1.0.0"
+      - key: DEBUG
+        value: "False"
+    healthCheckPath: /
+    autoDeploy: true

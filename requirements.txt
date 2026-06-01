@@ -1,0 +1,37 @@
+# ============================================================
+# AI Portfolio Recommendation & Risk Analysis System
+# Python Dependencies
+# ============================================================
+# Install all at once with: pip install -r requirements.txt
+# ============================================================
+
+# --- Web Framework (Backend API) ---
+fastapi==0.115.0          # High-performance async web framework for building REST APIs
+uvicorn==0.30.6           # ASGI server that runs the FastAPI application
+python-dotenv==1.0.1      # Loads environment variables from .env file into os.environ
+
+# --- Database ---
+sqlalchemy==2.0.35        # ORM (Object Relational Mapper) — maps Python classes to DB tables
+aiosqlite==0.20.0         # Async SQLite driver (optional, for async DB operations)
+
+# --- Data Validation ---
+pydantic==2.9.2           # Data validation & serialization using Python type hints
+pydantic-settings==2.5.2  # Extension to load settings from .env files into Pydantic models
+
+# --- Data Science & ML ---
+pandas==2.2.3             # Tabular data manipulation — DataFrames for stock data
+numpy==1.26.4             # Numerical computing — arrays, math operations
+scikit-learn==1.5.2       # Machine learning library — RandomForest, metrics, preprocessing
+joblib==1.4.2             # Serialize/deserialize ML models to/from disk
+
+# --- Stock Market Data ---
+yfinance==0.2.43          # Fetches real-time & historical stock data from Yahoo Finance
+
+# --- Frontend ---
+streamlit==1.38.0         # Rapid web app framework for data science dashboards
+plotly==5.24.1             # Interactive charting library (pie charts, candlesticks, etc.)
+requests==2.32.3          # HTTP client — frontend uses this to call the backend API
+
+# --- Testing ---
+pytest==8.3.3             # Test runner for unit and integration tests
+httpx==0.27.2             # Async HTTP client used by FastAPI's TestClient

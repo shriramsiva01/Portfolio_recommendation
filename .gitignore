@@ -1,0 +1,51 @@
+# ============================================================
+# .gitignore — Files to exclude from version control
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+
+# --- Environment Variables (NEVER commit secrets) ---
+.env
+
+# --- Database Files ---
+data/*.db
+*.sqlite3
+
+# --- ML Model Files (too large for git) ---
+ml/models/*.joblib
+ml/models/*.pkl
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Gemini/AI Assistant ---
+.gemini/
